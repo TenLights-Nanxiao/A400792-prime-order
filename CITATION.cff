@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint. Its final section describes the use of OpenAI Codex."
+title: "Formal proofs and computations for OEIS A400792"
+type: software
+version: "1.0"
+authors:
+  - family-names: "十光南晓"
+date-released: 2026-12-15
+repository-code: https://github.com/TenLights-Nanxiao/A400792-prime-order
+preferred-citation:
+  type: unpublished
+  title: "Prime order and position bounds for the greedy permutation A400792"
+  authors:
+    - family-names: "十光南晓"
+  year: 2026
+  month: 12
+  url: https://github.com/TenLights-Nanxiao/A400792-prime-order
+  notes: "Preprint v1. Human-directed investigation with AI-generated text, proofs and code by OpenAI Codex."
